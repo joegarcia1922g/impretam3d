@@ -1,0 +1,6 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-fNC3UYqL8RBuHUKd32B7x59sjZt+m3HC8Lk3VW99ufs=' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob:; object-src 'none'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'; connect-src 'self' blob: data:
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-DNS-Prefetch-Control: off
+  Cache-Control: no-store

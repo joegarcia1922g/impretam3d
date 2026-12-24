@@ -1,262 +1,51 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <!-- SEO Meta Tags -->
-    <title>Impretam 3D - Impresión 3D Profesional y Diseño Personalizado en México</title>
-    <meta name="description" content="Servicios profesionales de impresión 3D y diseño personalizado en México. Prototipado rápido, modelos 3D, proyectos escolares y consultoría técnica especializada.">
-    <meta name="keywords" content="impresión 3D México, diseño 3D, prototipado rápido, modelos 3D personalizados, proyectos escolares 3D, consultoría técnica, Impretam 3D">
-    <meta name="author" content="Impretam 3D">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://impretam3d.com/">
-    
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Impretam 3D - Impresión 3D Profesional y Diseño Personalizado">
-    <meta property="og:description" content="Transformamos tus ideas en realidad con tecnología de impresión 3D de vanguardia. Diseño personalizado, prototipado rápido y consultoría especializada.">
-    <meta property="og:image" content="https://impretam3d.com/images/og-image.jpg">
-    <meta property="og:url" content="https://impretam3d.com/">
-    <meta property="og:site_name" content="Impretam 3D">
-    <meta property="og:locale" content="es_MX">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Impretam 3D - Impresión 3D Profesional">
-    <meta name="twitter:description" content="Servicios profesionales de impresión 3D y diseño personalizado en México.">
-    <meta name="twitter:image" content="https://impretam3d.com/images/twitter-card.jpg">
-      <!-- Local Business Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Impretam 3D",
-      "description": "Servicios profesionales de impresión 3D y diseño personalizado",
-      "url": "https://impretam3d.com",
-      "telephone": "+52-833-431-8725",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "MX",
-        "addressLocality": "México"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "19.4326",
-        "longitude": "-99.1332"
-      },
-      "openingHours": [
-        "Mo-Fr 09:00-18:00",
-        "Sa 09:00-14:00"
-      ],
-      "sameAs": [
-        "https://www.facebook.com/impretam3d",
-        "https://www.instagram.com/impretam3d"
-      ],
-      "priceRange": "$$",
-      "serviceArea": {
-        "@type": "GeoCircle",
-        "geoMidpoint": {
-          "@type": "GeoCoordinates",
-          "latitude": "19.4326",
-          "longitude": "-99.1332"
-        },
-        "geoRadius": "50000"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios de Impresión 3D",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Diseño 3D Personalizado",
-              "description": "Creación de modelos 3D personalizados según especificaciones del cliente"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Impresión 3D Profesional",
-              "description": "Servicios de impresión 3D con diversos materiales y acabados"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Prototipado Rápido",
-              "description": "Desarrollo rápido de prototipos para validación de diseños"
-            }
-          }
-        ]
-      }
-    }
-    </script>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-        .header { background: #0a2a66; color: #fff; padding: 20px; display: flex; align-items: center; }
-        .logo { font-size: 2.5em; font-weight: bold; margin-right: 20px; }
-        .nav { margin-left: auto; }
-        .nav a { color: #fff; text-decoration: none; margin: 0 10px; font-size: 1.1em; }
-        .footer { background: #0a2a66; color: #fff; text-align: center; padding: 15px 0; position: fixed; width: 100%; bottom: 0; }
-        
-        .hero {
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(rgba(10, 42, 102, 0.7), rgba(10, 42, 102, 0.7)),
-                        url('https://images.unsplash.com/photo-1551103782-8ab07afd45c1?auto=format&fit=crop&q=60&w=1200') center/cover;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: -80px;
-            transition: background 0.3s ease;
-        }
-
-        .hero-content {
-            max-width: 800px;
-            animation: fadeIn 1s ease-in;
-        }
-
-        .hero h1 {
-            font-size: 4em;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        .hero p {
-            font-size: 1.3em;
-            line-height: 1.6;
-            margin-bottom: 30px;
-        }
-
-        .cta-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-        }
-
-        .cta-button {
-            padding: 15px 30px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
-
-        .primary-button {
-            background: #1a7f37;
-            color: white;
-        }
-
-        .secondary-button {
-            background: transparent;
-            color: white;
-            border: 2px solid white;
-        }
-
-        .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-        }
-
-        .features {
-            padding: 80px 20px;
-            background: white;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .feature-card {
-            text-align: center;
-            padding: 30px;
-            border-radius: 10px;
-            background: #f8f9fa;
-            transition: transform 0.3s ease;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .feature-icon {
-            font-size: 3em;
-            color: #1a7f37;
-            margin-bottom: 20px;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>    <link rel="stylesheet" href="css/whatsapp.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="css/whatsapp.css"></noscript>
-    <link rel="preconnect" href="https://images.unsplash.com">
-    <link rel="preconnect" href="https://upload.wikimedia.org">
-</head>
-<body>    <div class="header">
-        <a href="index.html" class="logo" style="color: inherit; text-decoration: none;">Impretam 3D</a>        <nav class="nav">
-            <a href="index.html">Inicio</a>
-            <a href="servicios.html">Servicios</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="dashboard-i3d/simple-login.html" style="opacity: 0.7;">Iniciar Sesión</a>
-        </nav>
-    </div>
-
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Impresión 3D Creativa</h1>
-            <p>Transformamos tus ideas en realidad con tecnología de vanguardia y diseño personalizado. Desde proyectos escolares hasta prototipos innovadores, estamos aquí para hacer tus sueños realidad.</p>
-            <div class="cta-buttons">
-                <a href="servicios.html" class="cta-button primary-button">Explorar Servicios</a>
-                <a href="contacto.html" class="cta-button secondary-button">Contactar</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="features">
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon">🎨</div>
-                <h3>Diseño Creativo</h3>
-                <p>Convertimos tus ideas en modelos 3D profesionales con atención al detalle.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">⚡</div>
-                <h3>Impresión Rápida</h3>
-                <p>Utilizamos tecnología de última generación para entregas eficientes.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">💡</div>
-                <h3>Asesoría Experta</h3>
-                <p>Te guiamos en cada paso del proceso para obtener los mejores resultados.</p>
-            </div>
-        </div>
-    </section>    <div class="footer">
-        &copy; 2025 Impretam 3D | <a href="terms.html" style="color: #fff; text-decoration: none;">Términos y Condiciones</a>
-    </div>    <!-- WhatsApp Floating Button -->
-    <a href="#" class="whatsapp-button">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
-    </a>    <script src="js/whatsapp.min.js" async></script>
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://www.impretam3d.com/" />
+    <meta name="theme-color" content="#6636ed" />
+    <meta
+      name="description"
+      content="Personaliza llaveros, macetas y letreros en 3D. Descarga STL y 3MF y solicita una cotización al taller."
+    />
+    <title>Diseño e impresión 3D en México · IMPRETAM</title>
+    <script type="module" crossorigin src="/generated/index-D1L6uKoX.js"></script>
+    <link rel="modulepreload" crossorigin href="/generated/vendor-uzh0YU0h.js">
+    <link rel="stylesheet" crossorigin href="/generated/index-CakfRlyO.css">
+  </head>
+  <body>
+    <header id="bar"></header>
+    <main id="app">
+      <section id="startup" style="max-width:32rem;margin:12vh auto;padding:24px;font:16px/1.6 system-ui">
+        <strong style="color:#6637e9">IMPRETAM</strong>
+        <h1 style="font-size:1.5rem">Diseño e impresión 3D en México</h1>
+        <p>Personaliza llaveros, macetas y letreros. Descarga tus diseños en STL o 3MF y solicita un precio de impresión al taller.</p>
+        <p id="startupStatus" role="status"></p>
+        <a href="https://www.impretam3d.com/">Abrir la página pública</a>
+        <noscript><p>Activa JavaScript para usar el visor y la tienda.</p></noscript>
+      </section>
+    </main>
+    <footer id="foot"></footer>
+    <aside id="help"></aside>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
     <script>
-        // Cargar y aplicar imagen de fondo desde localStorage
-        document.addEventListener('DOMContentLoaded', function() {
-            const savedBg = localStorage.getItem('indexBackground');
-            if (savedBg) {
-                const hero = document.querySelector('.hero');
-                hero.style.background = `linear-gradient(rgba(10, 42, 102, 0.7), rgba(10, 42, 102, 0.7)), url(${savedBg}) center/cover`;
-            }
-        });
+      if (location.protocol === 'file:') {
+        document.getElementById('startupStatus').textContent =
+          'Para cargar los modelos y la tienda, abre IMPRETAM en línea.'
+      } else {
+        document.getElementById('startupStatus').textContent = 'Cargando el taller 3D…'
+        setTimeout(function () {
+          const status = document.getElementById('startupStatus')
+          if (!status) return
+          status.textContent = 'La página tarda en responder. Revisa tu conexión y vuelve a intentarlo.'
+          const retry = document.querySelector('#startup a')
+          retry.href = location.href
+          retry.textContent = 'Volver a cargar'
+          retry.onclick = function () { location.reload(); return false }
+        }, 12000)
+      }
     </script>
-</body>
+  </body>
 </html>
